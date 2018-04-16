@@ -17,7 +17,7 @@ Authentication-related scripts
 
 React components
 1. **/common** Generic components, reusable
-2. **/<NAME>** Components related to specific functionality or view
+2. **/NAME** Components related to specific functionality or view
 ***
 
 **./containers**
