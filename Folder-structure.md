@@ -16,28 +16,17 @@ Authentication-related scripts
 **./components**
 
 React components
-  **/common**
-
-    Generic components, reusable
-  **/<NAME>**
-
-    Components related to specific functionality or view
+1. **/common** Generic components, reusable
+2. **/<NAME>** Components related to specific functionality or view
 ***
 
 **./containers**
 
 Containers for React logic and components
-  **/login**
-
-  Login system
-  **/main**
-  Main application
-    **/header**
-
-    Top-side of the application content
-    **/menu**
-
-    Left-side of the application content
+1. **/login** Login system
+2. **/main** Main application
+    1. **/header** Top-side of the application content
+    2. **/menu** Left-side of the application content
 ***
 
 **./creators**
