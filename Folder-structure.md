@@ -3,31 +3,45 @@
 Redux actions
 ***
 
-./api
+**./api**
 API implementation and mocks
-./auth
+***
+
+**./auth**
 Authentication-related scripts
-./components
+***
+
+**./components**
 React components
-  /common
+  **/common**
     Generic components, reusable
-  /<NAME>
+  **/<NAME>**
     Components related to specific functionality or view
-./containers
+***
+
+**./containers**
 Containers for React logic and components
-  /login
+  **/login**
   Login system
-  /main
+  **/main**
   Main application
-    /header
+    **/header**
     Top-side of the application content
-    /menu
+    **/menu**
     Left-side of the application content
-./creators
+***
+
+**./creators**
 Wrappers for secured components(private)
-./reducers
+***
+
+**./reducers**
 React reducers
-./scss
+***
+
+**./scss**
 SCSS styles
-./store
+***
+
+**./store**
 Store creator(index)
