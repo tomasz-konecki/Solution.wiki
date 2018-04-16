@@ -4,14 +4,17 @@ Redux actions
 ***
 
 **./api**
+
 API implementation and mocks
 ***
 
 **./auth**
+
 Authentication-related scripts
 ***
 
 **./components**
+
 React components
   **/common**
     Generic components, reusable
@@ -20,8 +23,10 @@ React components
 ***
 
 **./containers**
+
 Containers for React logic and components
   **/login**
+
   Login system
   **/main**
   Main application
@@ -32,16 +37,20 @@ Containers for React logic and components
 ***
 
 **./creators**
+
 Wrappers for secured components(private)
 ***
 
 **./reducers**
+
 React reducers
 ***
 
 **./scss**
+
 SCSS styles
 ***
 
 **./store**
+
 Store creator(index)
