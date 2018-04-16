@@ -1,7 +1,6 @@
 **./actions**
 
 Redux actions
-
 ***
 
 ./api
