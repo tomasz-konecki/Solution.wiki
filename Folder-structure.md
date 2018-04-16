@@ -1,5 +1,9 @@
-./actions
+**./actions**
+
 Redux actions
+
+***
+
 ./api
 API implementation and mocks
 ./auth
